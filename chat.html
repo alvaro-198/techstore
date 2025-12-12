@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CHAT AI - TechStore</title>
+    <link rel="stylesheet" href="chat.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">TechStore</div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="login.html">Login</a>
+            <a href="#" data-cart-toggle>🛒 Carrito (<span id="cart-count">0</span>)</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="chat.html" class="active">AI</a>
+        </nav>
+    </header>
+
+    <!-- CONTENEDOR DEL CHAT -->
+    <div class="chat-container">
+        <h2>TechStore AI</h2>
+
+        <div id="chat-messages" class="chat-box"></div>
+
+        <div class="chat-input-area">
+            <input type="text" id="chat-input" placeholder="Escribe tu mensaje...">
+            <button id="send-btn">Enviar</button>
+        </div>
+    </div>
+
+    <script src="chat.js"></script>
+</body>
+</html>

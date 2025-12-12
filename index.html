@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos | TechStore</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="script.js"></script>
+    <script defer src="cart.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="logo">TechStore</div>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="login.html">Login</a>
+        <a href="#" data-cart-toggle>🛒 Carrito (<span id="cart-count">0</span>)</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="chat.html">CHAT AI</a>
+    </nav>
+</header>
+
+
+<!-- HERO PRINCIPAL -->
+<section class="hero-banner">
+    <div class="hero-content">
+        <h1>Bienvenido a <span>TechStore</span></h1>
+        <p>La tienda líder en productos tecnológicos premium. Portátiles, componentes, gaming y más.</p>
+        <a href="productos.html" class="btn-primary">Explorar Productos</a>
+    </div>
+    <div class="hero-images">
+        <img src="images/13.jpeg">
+    </div>
+</section>
+
+<!-- SECCIÓN DESTACADOS -->
+<section class="featured-section">
+    <h2>Destacados</h2>
+    <div class="featured-grid">
+        <div class="featured-card">
+            <img src="images/14.jpeg">
+            <br>
+            <br>
+            <br>
+            <br>
+            <h3>Portátiles Gaming</h3>
+        </div>
+
+        <div class="featured-card">
+            <img src="images/15.png">
+             <br>
+             <br>
+             <br>
+             <br>
+             <br>
+             <br>
+            <h3>Teclados Mecánicos</h3>
+        </div>
+
+        <div class="featured-card">
+           <img src="images/17.jpeg">
+           <br>
+           <br>
+           <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <h3>Monitores</h3>
+        </div>
+
+        <div class="featured-card">
+            <img src="images/18.jpeg">
+            <h3>Auriculares Premium</h3>
+        </div>
+    </div>
+</section>
+
+<!-- SECCIÓN BENEFICIOS -->
+<section class="benefits">
+    <div class="benefit">
+        <img src="img/envio.png" alt="">
+        <h4>Envíos rápidos</h4>
+        <p>Entregas en 24/48 horas.</p>
+    </div>
+
+    <div class="benefit">
+        <img src="img/garantia.png" alt="">
+        <h4>Garantía oficial</h4>
+        <p>2 años de garantía en todos los productos.</p>
+    </div>
+
+    <div class="benefit">
+        <img src="img/soporte.png" alt="">
+        <h4>Soporte 24/7</h4>
+        <p>Atención personalizada siempre que lo necesites.</p>
+    </div>
+</section>
+
+<!-- Botón flotante del carrito -->
+<button class="cart-floating-btn" data-cart-toggle>🛒</button>
+
+<!-- CARRITO DESPLEGABLE (uniforme en todas las páginas) -->
+<div id="cart-panel" class="cart-panel">
+    <h2>🛒 Tu Carrito</h2>
+    <div id="cart-items"></div>
+    <div class="cart-footer">
+        <p>Total: <span id="cart-total">0€</span></p>
+        <button class="btn-buy">Finalizar Compra</button>
+    </div>
+</div>
+
+<footer>
+    © 2025 TechStore • Tecnología Premium
+</footer>
+
+</body>
+</html>

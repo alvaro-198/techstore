@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos | TechStore</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Script de productos (buscador y botones) -->
+    <script defer src="script.js"></script>
+
+    <!-- Carrito global (mismo para todas las páginas) -->
+    <script defer src="cart.js"></script>
+</head>
+
+<body>
+  
+<header>
+    <div class="logo">TechStore</div>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="login.html">Login</a>
+        <a href="#" data-cart-toggle>🛒 Carrito (<span id="cart-count">0</span>)</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="chat.html">CHAT AI</a>
+    </nav>
+</header>
+<h1 class="section-title">Productos Informáticos</h1>
+
+<input type="text" id="search" placeholder="Buscar productos...">
+
+<div class="grid">
+
+    <!-- PC GAMING -->
+    <div class="item">
+        <img src="images/1.jpeg">
+        <h3>PC Gaming Ultra RTX 4070</h3>
+        <p>Intel i7 · 32GB RAM · 1TB NVMe · RTX 4070</p>
+        <p class="precio">1,749€</p>
+        <button class="add-cart" data-name="PC Gaming RTX 4070" data-price="1749" data-img="images/1.jpeg">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <!-- PORTÁTIL -->
+    <div class="item">
+        <img src="images/2.jpeg">
+        <h3>MacBook Air M2</h3>
+        <p>Ligero · 13&quot; Retina · 256GB SSD</p>
+        <p class="precio">1,199€</p>
+        <button class="add-cart" data-name="MacBook Air M2" data-price="1199" data-img="images/2.jpeg">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <!-- MONITOR -->
+    <div class="item">
+        <img src="images/3.jpeg">
+        <h3>Monitor 27&quot; 165Hz</h3>
+        <p>Gaming · 1ms · IPS · Full HD</p>
+        <p class="precio">249€</p>
+        <button class="add-cart" data-name="Monitor 27 165Hz" data-price="249" data-img="images/3.jpeg">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <!-- TECLADO MECÁNICO -->
+    <div class="item">
+        <img src="images/4.jpeg">
+        <h3>Teclado Mecánico RGB</h3>
+        <p>Switch Red · Chasis metálico</p>
+        <p class="precio">79€</p>
+        <button class="add-cart" data-name="Teclado Mecánico RGB" data-price="79" data-img="images/4.jpeg">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <!-- RATÓN -->
+    <div class="item">
+        <img src="images/5.jpeg">
+        <h3>Ratón Gaming 16000 DPI</h3>
+        <p>RGB · Sensor óptico</p>
+        <p class="precio">49€</p>
+        <button class="add-cart" data-name="Ratón Gaming 16000 DPI" data-price="49" data-img="images/5.jpeg">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <!-- AURICULARES -->
+    <div class="item">
+        <img src="images/6.jpeg">
+        <h3>Auriculares 7.1 Surround</h3>
+        <p>Micrófono HD · USB</p>
+        <p class="precio">59€</p>
+        <button class="add-cart" data-name="Auriculares 7.1" data-price="59" data-img="images/6.jpeg">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <!-- SSD -->
+    <div class="item">
+        <img src="images/7.jpeg">
+        <h3>SSD NVMe 1TB</h3>
+        <p>3500 MB/s lectura · PCIe 3.0</p>
+        <p class="precio">89€</p>
+        <button class="add-cart" data-name="SSD NVMe 1TB" data-price="89" data-img="images/7.jpeg">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <!-- GPU -->
+    <div class="item">
+        <img src="images/8.jpeg">
+        <h3>NVIDIA RTX 4060 Ti</h3>
+        <p>8GB GDDR6 · DLSS3</p>
+        <p class="precio">459€</p>
+        <button class="add-cart" data-name="NVIDIA RTX 4060 Ti" data-price="459" data-img="images/8.jpeg">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <!-- PLACA BASE -->
+    <div class="item">
+        <img src="images/9.jpeg">
+        <h3>Placa Base ASUS B550</h3>
+        <p>Ryzen · PCIe 4.0 · RGB</p>
+        <p class="precio">129€</p>
+        <button class="add-cart" data-name="Placa Base ASUS B550" data-price="129" data-img="images/9.jpeg">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <!-- CPU -->
+    <div class="item">
+        <img src="images/10.jpeg">
+        <h3>AMD Ryzen 7 5800X</h3>
+        <p>8 núcleos · 4.7GHz Boost</p>
+        <p class="precio">289€</p>
+        <button class="add-cart" data-name="AMD Ryzen 7 5800X" data-price="289" data-img="images/10.jpeg">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <!-- TORRE -->
+    <div class="item">
+        <img src="images/11.jpeg">
+        <h3>Torre ATX RGB Cristal</h3>
+        <p>3 ventiladores · Vidrio templado</p>
+        <p class="precio">69€</p>
+        <button class="add-cart" data-name="Torre ATX RGB" data-price="69" data-img="images/11.jpeg">
+            Añadir al carrito
+        </button>
+    </div>
+
+    <!-- SILLA -->
+    <div class="item">
+        <img src="images/12.jpeg">
+        <h3>Silla Gaming Pro</h3>
+        <p>Ergonómica · Reclinable</p>
+        <p class="precio">159€</p>
+        <button class="add-cart" data-name="Silla Gaming Pro" data-price="159" data-img="images/12.jpeg">
+            Añadir al carrito
+        </button>
+    </div>
+
+</div>
+
+<!-- PANEL CARRITO GLOBAL -->
+<div id="cart-panel">
+    <h2>Carrito</h2>
+    <div id="cart-items"></div>
+
+    <div class="cart-footer">
+        <p><strong>Total: </strong><span id="cart-total">0€</span></p>
+        <button class="btn-buy">Comprar</button>
+    </div>
+</div>
+
+<footer>
+    © 2025 TechStore • Tecnología Premium
+</footer>
+
+</body>
+</html>

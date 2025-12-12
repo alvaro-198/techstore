@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore - Registro</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="cart.js"></script>
+</head>
+<body>
+
+<header>
+    <div class="logo">TechStore</div>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="login.html">Login</a>
+        <a href="#" data-cart-toggle>🛒 Carrito (<span id="cart-count">0</span>)</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="chat.html">CHAT AI</a>
+    </nav>
+</header>
+
+
+<button class="cart-floating-btn" data-cart-toggle>🛒</button>
+
+<div class="auth-container">
+    <h2>Crear Cuenta</h2>
+
+    <form class="auth-form">
+        <label>Nombre completo</label>
+        <input type="text" placeholder="Juan Pérez">
+
+        <label>Email</label>
+        <input type="email" placeholder="correo@ejemplo.com">
+
+        <label>Contraseña</label>
+        <input type="password" placeholder="********">
+
+        <label>Repetir contraseña</label>
+        <input type="password" placeholder="********">
+
+        <button class="btn-primary">Registrarse</button>
+
+        <p>¿Ya tienes cuenta? <a href="login.html">Iniciar sesión</a></p>
+    </form>
+</div>
+
+<div id="cart-panel" class="cart-panel">
+    <h2>🛒 Tu Carrito</h2>
+    <div id="cart-items"></div>
+    <div class="cart-footer">
+        <p>Total: <span id="cart-total">0€</span></p>
+        <button class="btn-buy">Finalizar Compra</button>
+    </div>
+</div>
+
+<footer>
+    © 2025 TechStore • Tecnología Premium
+</footer>
+
+</body>
+</html>
